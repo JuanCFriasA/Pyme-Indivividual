@@ -1,6 +1,6 @@
 # VillaTech 💻
 
-Sitio web de VillaTech, una tienda de componentes y PCs ensambladas en Santo Domingo, República Dominicana. Este proyecto fue creado como parte de un reto universitario llamado **"Hackeando el Futuro de una Pyme"**, donde la empresa debía reconstruir su presencia digital desde cero tras un misterioso ataque.
+Sitio web de VillaTech, una tienda de componentes y PCs ensambladas en Santo Domingo, República Dominicana. Este proyecto fue creado como parte de la asignacion de la unidad 3 llamado **"Hackeando el Futuro de una Pyme"** de la materia Programacion III, , donde la empresa debía reconstruir su presencia digital desde cero tras un misterioso ataque.
 
 ---
 
