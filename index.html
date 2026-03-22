@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="VillaTech, tu tienda de componentes PC en República Dominicana. Garantía real, entrega rápida y soporte técnico experto. ¡Construye tu PC con nosotros!" />
+  <meta name="keywords" content="tienda de computadoras, componentes PC, Santo Domingo, República Dominicana, procesadores, memoria RAM, almacenamiento, cases, fuentes, PCs ensambladas" />
+  <meta name="author" content="Juan Carlos Frias Alfonso" />
+  <title>VillaTech</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon"/>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+
+<!-- Pantalla de error inicial -->
+<div id="error-screen">
+  <div class="error-box">
+    <h1>ERROR 404</h1>
+    <p>La página que buscas no existe.<br/>Tenemos tus datos</p>
+    <p style="color:#ff4444; font-size:0.85rem; margin-bottom: 20px;">Si quieres recuperar tu información, Envia 10 bitcoins a nuestra wallet 1zo5u3234236</p>
+    <button id="recover-btn" onclick="recover()">[ INICIAR RECUPERACIÓN ]</button>
+  </div>
+</div>
+
+<div id="main-site" style="display:none">
+
+  <nav>
+    <div class="nav-logo"><img src="img/logo.png" alt="VillaTech Logo" class="nav-logo-img" /></div>
+    <ul>
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="historia.html">El Misterio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="dark-btn" onclick="toggleDark()">Modo Claro</button>
+  </nav>
+
+  <div class="hero">
+    <h1>VILLATECH</h1>
+    <p>Renacidos del caos digital. Tu tienda de componentes PC en República Dominicana.</p>
+    <div class="hero-btns">
+      <a href="servicios.html" class="btn-primary">Ver Productos</a>
+      <a href="historia.html" class="btn-outline">Descubrir el Misterio</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>¿Qué Vendemos?</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🧠</div>
+        <h3>Procesadores</h3>
+        <p>Intel y AMD última generación</p>
+      </div>
+      <div class="card">
+        <div class="icon">💾</div>
+        <h3>Memoria RAM</h3>
+        <p>DDR4 y DDR5 de alta velocidad</p>
+      </div>
+      <div class="card">
+        <div class="icon">💿</div>
+        <h3>Almacenamiento</h3>
+        <p>SSD NVMe, SATA y HDD</p>
+      </div>
+      <div class="card">
+        <div class="icon">🖥️</div>
+        <h3>Cases y Fuentes</h3>
+        <p>Gabinetes y fuentes certificadas</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>PCs Ensambladas</h3>
+        <p>Equipos listos para usar</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--dark2); padding: 55px 30px; max-width: 100%;">
+    <div style="max-width:1050px; margin:0 auto;">
+      <h2>¿Por Qué VillaTech?</h2>
+      <div class="grid">
+        <div class="card"><div class="icon">🛡️</div><h3>Garantía Real</h3><p>Todos los productos con garantía verificada</p></div>
+        <div class="card"><div class="icon">🚀</div><h3>Entrega Rápida</h3><p>Enviamos a todo Santo Domingo y el país</p></div>
+        <div class="card"><div class="icon">🔧</div><h3>Soporte Técnico</h3><p>Asesoría antes y después de tu compra</p></div>
+        <div class="card"><div class="icon">💰</div><h3>Precios Justos</h3><p>Competitivos y sin sorpresas</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 VillaTech · Santo Domingo, República Dominicana</p>
+    <div class="links">
+      <a href="historia.html">El Misterio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <p style="margin-top:10px; font-size:0.72rem;">Sistema restaurado tras el Gran Borrado · Nunca más.</p>
+  </footer>
+
+</div>
+
+<!-- Chatbot -->
+<button id="chat-btn" onclick="toggleChat()">💬</button>
+<div id="chat-window">
+  <div class="chat-head">
+    <span>🤖 VillaBot</span>
+    <button onclick="toggleChat()">✕</button>
+  </div>
+  <div class="chat-msgs" id="chat-msgs">
+    <div class="msg bot">Hola, soy VillaBot. ¿En qué te ayudo?</div>
+  </div>
+  <div class="chat-input">
+    <input type="text" id="chat-input" placeholder="Escribe aquí..." onkeydown="if(event.key==='Enter') sendMsg()" />
+    <button onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<!-- Easter Egg: Konami ↑↑↓↓←→←→ -->
+<div id="easter">
+  <div class="easter-box">
+    <h2>🔓 ACCESO CONCEDIDO</h2>
+    <p>Has encontrado el archivo secreto del Gran Borrado.</p>
+    <p style="color:#00bcd4;">"El ataque vino desde adentro. Alguien quería que VillaTech desapareciera para siempre. Pero fallaron."</p>
+    <p style="font-size:0.72rem; margin-top:8px;">— Archivo encriptado #VT-001 —</p>
+    <button onclick="closeEaster()">Cerrar</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

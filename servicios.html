@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VillaTech - Servicios</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo"><img src="img/logo.png" alt="VillaTech Logo" class="nav-logo-img" /></div>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">El Misterio</a></li>
+      <li><a href="servicios.html" class="active">Servicios</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <button class="dark-btn" onclick="toggleDark()">Modo Claro</button>
+  </nav>
+
+  <div class="hero" style="padding: 50px 30px;">
+    <h1 style="font-size:2.2rem;">NUESTROS PRODUCTOS</h1>
+    <p>Componentes reales. Precios justos. Expertos que entienden tu build.</p>
+  </div>
+
+
+  <section>
+    <h2>Catálogo de Componentes</h2>
+    <div class="filters">
+      <button class="filter-btn active" onclick="filtrar(this, 'all')">Todos</button>
+      <button class="filter-btn" onclick="filtrar(this, 'cpu')">CPU</button>
+      <button class="filter-btn" onclick="filtrar(this, 'ram')">RAM</button>
+      <button class="filter-btn" onclick="filtrar(this, 'ssd')">SSD</button>
+      <button class="filter-btn" onclick="filtrar(this, 'case')">Cases</button>
+    </div>
+    <div class="grid" id="prod-grid">
+
+    </div>
+  </section>
+
+
+  <section style="background: var(--dark2); padding: 55px 30px; max-width: 100%;">
+    <div style="max-width:1050px; margin:0 auto;">
+      <h2>PCs Ensambladas</h2>
+      <div class="builds-grid">
+
+        <div class="build-card">
+          <h3>VillaTech Starter</h3>
+          <div class="build-img-wrap">
+            <img src="https://preview.redd.it/core-i3-12100-build-general-media-living-room-light-gaming-v0-lyi0fyfoa6s81.jpg?width=640&crop=smart&auto=webp&s=73cb0450fa9bc75239340a94196a9fa4b74cc773" alt="VillaTech Starter">
+          </div>
+          <div class="price">RD$ 28,000</div>
+          <ul>
+            <li>Intel Core i3-12100</li>
+            <li>8GB DDR4 RAM</li>
+            <li>240GB SSD SATA</li>
+            <li>Case ATX + Fuente 450W</li>
+            <li>Windows 11 Home</li>
+          </ul>
+          <a href="contacto.html" class="btn-outline">Ordenar</a>
+        </div>
+
+        <div class="build-card featured">
+          <h3>⭐ VillaTech Pro</h3>
+          <div class="build-img-wrap">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOE4knZqzWeVAS5H_QRIkDXPjcBsf_MozQ_A&s" alt="VillaTech Pro">
+          </div>
+          <div class="price">RD$ 55,000</div>
+          <ul>
+            <li>AMD Ryzen 5 7600X</li>
+            <li>16GB DDR5 RAM</li>
+            <li>512GB NVMe SSD</li>
+            <li>Case RGB + Fuente 650W</li>
+            <li>Windows 11 Pro</li>
+          </ul>
+          <a href="contacto.html" class="btn-primary">Ordenar</a>
+        </div>
+
+        <div class="build-card">
+          <h3>🔥 VillaTech Gaming</h3>
+          <div class="build-img-wrap">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_688912-MLM71393464471_082023-O.webp" alt="VillaTech Gaming">
+          </div>
+          <div class="price">RD$ 95,000</div>
+          <ul>
+            <li>Intel Core i7-14700K</li>
+            <li>32GB DDR5 RGB</li>
+            <li>1TB NVMe Gen4</li>
+            <li>NVIDIA RTX 4060</li>
+            <li>Case Full Tower + 850W</li>
+          </ul>
+          <a href="contacto.html" class="btn-outline">Ordenar</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 VillaTech · Santo Domingo, República Dominicana</p>
+    <div class="links">
+      <a href="historia.html">El Misterio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </footer>
+
+  <!-- Chatbot -->
+  <button id="chat-btn" onclick="toggleChat()">💬</button>
+  <div id="chat-window">
+    <div class="chat-head"><span>🤖 VillaBot</span><button onclick="toggleChat()">✕</button></div>
+    <div class="chat-msgs" id="chat-msgs">
+      <div class="msg bot">¡Bienvenido a servicios! ¿Necesitas ayuda para elegir componentes?</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="chat-input" placeholder="Escribe aquí..." onkeydown="if(event.key==='Enter') sendMsg()" />
+      <button onclick="sendMsg()">➤</button>
+    </div>
+  </div>
+
+  <div id="easter">
+    <div class="easter-box">
+      <h2>🔓 ACCESO CONCEDIDO</h2>
+      <p>Has encontrado el archivo secreto del Gran Borrado.</p>
+      <p style="color:#00bcd4;">"El ataque vino desde adentro. Alguien quería que VillaTech desapareciera para siempre. Pero fallaron."</p>
+      <p style="font-size:0.72rem; margin-top:8px;">— Archivo encriptado #VT-001 —</p>
+      <button onclick="closeEaster()">Cerrar</button>
+    </div>
+  </div>
+
+<script src="main.js"></script>
+</body>
+</html>

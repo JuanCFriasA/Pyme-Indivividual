@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VillaTech - Contacto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo"><img src="img/logo.png" alt="VillaTech Logo" class="nav-logo-img" /></div>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="historia.html">El Misterio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contacto.html" class="active">Contacto</a></li>
+    </ul>
+    <button class="dark-btn" onclick="toggleDark()">Modo Claro</button>
+  </nav>
+
+  <div class="hero" style="padding: 50px 30px;">
+    <h1 style="font-size:2.2rem;">CONTÁCTANOS</h1>
+    <p>Después del Gran Borrado, nunca más nos quedaremos sin comunicación.</p>
+  </div>
+
+
+  <section>
+    <h2>Envíanos un Mensaje</h2>
+    <div class="form-box">
+      <div class="form-group">
+        <label>Nombre</label>
+        <input type="text" id="nombre" placeholder="Tu nombre" />
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="tu@email.com" />
+      </div>
+      <div class="form-group">
+        <label>¿Qué necesitas?</label>
+        <select>
+          <option value="">Selecciona una opción</option>
+          <option>Cotización de PC</option>
+          <option>Consulta de componentes</option>
+          <option>Soporte técnico</option>
+          <option>Otro</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Mensaje</label>
+        <textarea id="mensaje" rows="4" placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+      </div>
+      <button class="btn-primary" onclick="enviar()">Enviar Mensaje</button>
+      <div id="form-msg"></div>
+    </div>
+  </section>
+
+
+  <section style="background: var(--dark2); padding: 55px 30px; max-width: 100%;">
+    <div style="max-width: 600px; margin: 0 auto;">
+      <h2>Información de Contacto</h2>
+      <ul class="info-list">
+        <li><span>📍</span> Av. 27 de Febrero #42, Santo Domingo, RD</li>
+        <li><span>📞</span> (809) 555-7890</li>
+        <li><span>💬</span> (809) 555-4321 (WhatsApp)</li>
+        <li><span>📧</span> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="21484f474e6157484d4d40554442490f454e">[email&#160;protected]</a></li>
+        <li><span>⏰</span> Lun–Vie: 9am–7pm | Sáb: 10am–5pm</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <section>
+    <h2>Nuestra Ubicación</h2>
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60715.99!2d-69.9921!3d18.4731!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ea561f803e4b1a7%3A0x80de15a99e2cdf01!2sSanto%20Domingo!5e0!3m2!1ses!2sdo!4v1700000000000"
+        width="100%"
+        height="320"
+        style="border:0; display:block;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+  </section>
+
+
+  <section>
+    <div style="background: var(--card); border: 1px solid #ff4444; border-radius: 8px; padding: 24px;">
+      <p style="color: #ff4444; font-size:0.82rem; margin-bottom: 10px;">📋 NOTA POST-INCIDENTE · Para nuestros clientes</p>
+      <p style="color: var(--muted); font-size:0.88rem; line-height:1.7;">
+        Después del Gran Borrado del 14 de noviembre de 2024, todos los pedidos pendientes fueron documentados manualmente y honrados.
+        Si eras cliente antes del incidente y tienes alguna reclamación, contáctanos con tu nombre y fecha de compra.
+        <strong style="color:var(--text)"> Nunca abandonamos a nuestros clientes.</strong>
+      </p>
+      <p style="color: var(--green); font-size: 0.78rem; margin-top: 12px;">Caso #VT-2024-1114 · Estado: RESUELTO</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 VillaTech · Santo Domingo, República Dominicana</p>
+    <div class="links">
+      <a href="historia.html">El Misterio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+  </footer>
+
+  <!-- Chatbot -->
+  <button id="chat-btn" onclick="toggleChat()">💬</button>
+  <div id="chat-window">
+    <div class="chat-head"><span>🤖 VillaBot</span><button onclick="toggleChat()">✕</button></div>
+    <div class="chat-msgs" id="chat-msgs">
+      <div class="msg bot">¿Tienes preguntas antes de contactarnos? Con gusto te ayudo.</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="chat-input" placeholder="Escribe aquí..." onkeydown="if(event.key==='Enter') sendMsg()" />
+      <button onclick="sendMsg()">➤</button>
+    </div>
+  </div>
+
+  <div id="easter">
+    <div class="easter-box">
+      <h2>🔓 ACCESO CONCEDIDO</h2>
+      <p>Has encontrado el archivo secreto del Gran Borrado.</p>
+      <p style="color:#00bcd4;">"El ataque vino desde adentro. Alguien quería que VillaTech desapareciera para siempre. Pero fallaron."</p>
+      <p style="font-size:0.72rem; margin-top:8px;">— Archivo encriptado #VT-001 —</p>
+      <b
